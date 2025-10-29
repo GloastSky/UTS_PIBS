@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySIProfile</title>
+    <link rel="stylesheet" href="style.css">    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <img src="WA.jpg" alt="Foto Mahasiswa">
+        </div>
+        <h1>Profil Mahasiswa</h1>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#" onclick="tampilKonten('biodata')">Biodata</a></li>
+        <li><a href="#" onclick="tampilKonten('pendidikan')">Pendidikan</a></li>
+        <li><a href="#" onclick="tampilKonten('pengalaman')">Pengalaman</a></li>
+        <li><a href="#" onclick="tampilKonten('keahlian')">Keahlian</a></li>
+        <li><a href="#" onclick="tampilKonten('publikasi')">Publikasi</a></li>
+    </ul>
+</nav>
+
+<section id="konten">
+    <h2>Biodata</h2>
+    <p><strong>NIM:</strong> 2024081001</p>
+    <p><strong>Nama:</strong> Vincent Ferdianto</p>
+    <p><strong>Agama:</strong> Katolik</p>
+    <p><strong>Tanggal Lahir:</strong> 21 Februari 2005</p>
+    <p><strong>Tempat Lahir:</strong> Belinyu</p>
+</section>
+
+<aside>
+    <h3>Hobi:</h3>
+    <ul>
+        <li>Bulutangkis</li>
+        <li>Game</li>
+        <li>Komik</li>
+        <li>Berenang</li>
+        <li>Mendengar Musik</li>
+    </ul>
+</aside>
+
+<footer>
+    <div class="sosmed">
+        <i class="fab fa-twitter"></i><a href="#" target="_blank">@-</a><br>
+        <i class="fab fa-facebook"></i><a href="https://www.facebook.com/vincent.ferdianto" target="_blank">@Vincent Ferdianto</a><br>
+        <i class="fab fa-instagram"></i><a href="https://www.instagram.com/vincentferdianto/" target="_blank">@vincentferdianto</a>
+    </div>
+    <div class="copyright">
+        <p>© Copyright 2020. All Rights Reserved</p>
+    </div>
+    <div class="namaweb">
+        <p><strong>MySIProfile</strong><br>Connecting Ideas Through Information</p>
+    </div>
+</footer>
+
+<script>
+function tampilKonten(menu) {
+    const konten = document.getElementById('konten');
+    if (menu === 'biodata') {
+        konten.innerHTML = `
+            <h2>Biodata</h2>
+            <p><strong>NIM:</strong> 2024081001</p>
+            <p><strong>Nama:</strong> Vincent Ferdianto</p>
+            <p><strong>Agama:</strong> Katolik</p>
+            <p><strong>Tanggal Lahir:</strong> 21 Februari 2005</p>
+            <p><strong>Tempat Lahir:</strong> Belinyu</p>`;
+    } else if (menu === 'pendidikan') {
+        konten.innerHTML = `
+            <h2>Pendidikan</h2>
+            <ul>
+                <li>SD Negeri 10 Belinyu</li>
+                <li>SMP Negeri 2 Belinyu</li>
+                <li>SMA Negeri 1 Belinyu</li>
+                <li>Universitas Pembangunan Jaya</li>
+            </ul>`;
+    } else if (menu === 'pengalaman') {
+        konten.innerHTML = `
+            <h2>Pengalaman</h2>
+            <ul>
+                <li>Panitia PRIMA (2025)</li>
+                <li>Anggota OSIS (2019-2020)</li>
+                <li>Panitia Seminar Nasional Teknologi Digital Kampus (2024)</li>
+                <li>Magang di Divisi IT Universitas sebagai Front-End Developer (2024)</li>
+            </ul>`;
+    } else if (menu === 'keahlian') {
+        konten.innerHTML = `
+            <h2>Keahlian</h2>
+            <ul>
+                <li>Bahasa Pemrograman: HTML, CSS, JavaScript, dan Python</li>
+                <li>Desain Antarmuka Menggunakan Figma & Canva</li>
+                <li>Pengelolaan Database MySQL</li>
+                <li>Menulis Laporan dan Dokumentasi Ilmiah</li>
+                <li>Kerjasama Tim dan Manajemen Waktu</li>
+            </ul>`;
+    } else if (menu === 'publikasi') {
+        konten.innerHTML = `
+            <h2>Publikasi</h2>
+            <ul>
+                <li>Artikel: "Membangun Web Responsif", 2024</li>
+                <li>Artikel: "Analisis Efektivitas Sistem Informasi Akademik di Lingkungan Kampus", 2024</li>
+                <li>Artikel: "Perancangan Database untuk Aplikasi Manajemen Kegiatan Mahasiswa", 2025</li>
+                <li>Makalah: "Pemanfaatan Dashboard Interaktif untuk Monitoring Data Akademik", 2025</li>
+            </ul>`;
+    }
+}
+</script>
+
+</body>
+</html>
